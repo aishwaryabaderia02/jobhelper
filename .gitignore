@@ -1,0 +1,21 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore actual contact lists but keep the sample
+*.csv
+!apollo-contacts-export-sample.csv
+
+# Ignore resumes or other sensitive documents
+*.pdf
+*.docx
